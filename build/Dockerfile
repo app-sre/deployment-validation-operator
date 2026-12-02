@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/go-toolset:1795320529 AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset:1796030148 AS builder
 
 USER root
 
