@@ -52,8 +52,6 @@ spec:
                 app: deployment-validation-operator
                 name: deployment-validation-operator
             spec:
-              nodeSelector:
-                kubernetes.io/arch: amd64
               affinity:
                 podAntiAffinity:
                   preferredDuringSchedulingIgnoredDuringExecution:
