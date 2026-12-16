@@ -22,8 +22,6 @@ spec:
         name: deployment-validation-operator
         app: deployment-validation-operator
     spec:
-      nodeSelector:
-        kubernetes.io/arch: amd64
       tolerations:
         - key: node-role.kubernetes.io/infra
           operator: Exists
