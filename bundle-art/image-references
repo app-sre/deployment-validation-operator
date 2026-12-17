@@ -10,4 +10,4 @@ spec:
   - name: deployment-validation-rhel8-operator
     from:
       kind: DockerImage
-      name: registry.redhat.io/dvo/deployment-validation-rhel8-operator@sha256:747b96da97035aade3fb2742d39af8348a0ed8ce7e89e846f31cff0939bb884d
+      name: registry.redhat.io/dvo/deployment-validation-rhel8-operator@sha256:bdcddd6aaa0626198420cf1a057d94852cce95b0a3093ba5ac9d5a9e7b9b29e5
