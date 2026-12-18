@@ -1,0 +1,19 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  name: prod-custom-snapshot-bundle-v0-7-19-rc1-2026-12-17
+  namespace: dvo-obsint-tenant
+  labels:
+    test.appstudio.openshift.io/type: override
+    appstudio.openshift.io/application: deployment-validation-operator
+spec:
+  application: deployment-validation-operator
+  components:
+    - containerImage: quay.io/redhat-user-workloads/dvo-obsint-tenant/deployment-validation-operator-bundle@sha256:78e719d820db84e0722519099bd77283fc01d2e52b5168a202f01e39375c5e55
+      name: deployment-validation-operator-bundle
+      source:
+        git:
+          context: konflux-ci/bundle
+          revision: cdafe799762a25db08663e624a70fe6819202436
+          url: https://github.com/app-sre/deployment-validation-operator
