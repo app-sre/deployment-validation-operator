@@ -1,0 +1,33 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: prod-release-bundle-v0-7-19-rc1-2026-12-17
+  namespace: dvo-obsint-tenant
+spec:
+  snapshot: prod-custom-snapshot-bundle-v0-7-19-rc1-2026-12-17
+  releasePlan: release-plan-prod
+  data:
+    releaseNotes:
+      cves:
+        - component: deployment-validation-operator
+          key: CVE-2026-78659
+          packages:
+            - golang.org/x/net
+        - component: deployment-validation-operator
+          key: CVE-2026-78660
+          packages:
+            - golang.org/x/net
+        - component: deployment-validation-operator
+          key: CVE-2026-78667
+          packages: []
+        - component: deployment-validation-operator
+          key: CVE-2026-116591
+          packages:
+            - github.com/klauspost/compress
+      description: |
+        This release resolves issues with outdated libraries and vulnerabilities present in the 0.7.18 release.
+      solution: |
+        Before applying this update, make sure all previously released errata relevant to your system have been applied. For details on how to apply this update, refer to: https://access.redhat.com/articles/11258
+      synopsis: Maintenance update
+      topic: Deployment Validation Operator 0.7.19
